@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="1600" viewBox="0 0 1400 1600">
+<defs>
+<linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+<stop offset="0%" stop-color="#0d171c"/>
+<stop offset="100%" stop-color="#16303a"/>
+</linearGradient>
+</defs>
+<rect width="1400" height="1600" fill="url(#g)"/>
+<circle cx="1080" cy="250" r="220" fill="#62d4c7" opacity="0.16"/>
+<circle cx="220" cy="1280" r="260" fill="#62d4c7" opacity="0.08"/>
+<rect x="100" y="130" width="1200" height="1340" rx="48" fill="#101c23" stroke="#29444f" stroke-width="3"/>
+<text x="700" y="520" fill="#edf7f6" font-family="Inter, Arial, sans-serif" font-size="92" font-weight="700" text-anchor="middle">BeTu
+Rehab</text>
+<text x="700" y="650" fill="#99d3ce" font-family="Inter, Arial, sans-serif" font-size="38" text-anchor="middle">soukromá fyzioterapie • Vinohrady</text>
+<text x="700" y="800" fill="#a8bcc3" font-family="Inter, Arial, sans-serif" font-size="34" text-anchor="middle">Sem doplnit reálnou fotku terapeuta / týmu</text>
+<text x="700" y="860" fill="#a8bcc3" font-family="Inter, Arial, sans-serif" font-size="34" text-anchor="middle">z veřejných materiálů nebo od klienta</text>
+</svg>
